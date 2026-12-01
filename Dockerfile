@@ -1,4 +1,4 @@
-FROM golang:1.24.4 AS builder
+FROM golang:1.26.11 AS builder
 ENV SRC=github.com/segmentio/data-digger
 ENV CGO_ENABLED=0
 
